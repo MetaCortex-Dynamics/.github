@@ -1,0 +1,7 @@
+owner := Devon A. Generally
+role := principal
+purpose := CREATE_FIRST_ONLY
+scope := gitlab.com/metacortex-dynamics/metacortex-code
+algorithm := Ed25519
+public_key_hex := 6af4051a393f059561b7c122173f70aa33b999eefebf70ff7c6c5a4514767412
+fingerprint_sha256 := f1d5c6c6cbca68812a730f87fe7cf73e37b157cacc9cd89a8f24ebb4f2c5ce2c

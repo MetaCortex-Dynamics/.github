@@ -1,0 +1,3 @@
+domain := METACORTEX|GENESIS|ENROLL|v1|
+signed := sha256 70927968cb50d72b7a89fc78a1327cb0c172ea1727bcaef713fee937c03fbb2d (322 bytes, metacortex_genesis_ed25519.pub)
+signature_hex := e51e6534f3dd2090fbb71ab9dd314057a6fc5b8a047dc4c3d49e77a38c9081900ab451a187bb7d22e7022e0799a703032a364c788aa977df58d59b3e65a45608
